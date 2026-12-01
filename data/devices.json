@@ -1,6 +1,6 @@
 [
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "device_internal_id": "TUM_AL01",
     "device_manufacturer": "Condor Instruments",
     "device_model": "ActLumus AL0101",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "device_internal_id": "TUM_AL02",
     "device_manufacturer": "Condor Instruments",
     "device_model": "ActLumus AL0101",
@@ -46,7 +46,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "device_internal_id": "TUM_AL03",
     "device_manufacturer": "Condor Instruments",
     "device_model": "ActLumus AL0101",
